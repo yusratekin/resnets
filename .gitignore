@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+.env
+
+# Deep Learning
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+logs/
+runs/
+checkpoints/
+models/
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# Temporary
+*.tmp
+*.bak
